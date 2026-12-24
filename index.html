@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techaimz: AI-powered apps and websites</title>
+<meta name="description" content="Techaimz builds AI-integrated apps and websites, plus desktop apps, video editing and design.">
+<link rel="icon" href="assets/techaimz-mark.webp">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="ld-mark"><img src="assets/techaimz-ta.png" alt="" width="90" height="78"><b></b><b></b><b></b><b></b><b></b></div><i></i></div>
+<script>
+// leaves when the page has loaded, never stays longer than 4s
+{ const el = document.getElementById('loader'), t = Date.now();
+  const done = () => setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 600); }, Math.max(0, 1500 - (Date.now() - t)));
+  addEventListener('load', done); setTimeout(done, 4000); }
+</script>
+<div class="aura" aria-hidden="true"><i></i><i></i></div>
+<canvas id="dots" aria-hidden="true"></canvas>
+<a class="skip" href="#services">Skip to services</a>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Techaimz</a>
+  <nav>
+    <div class="links" id="links">
+    <a href="#services">Services</a>
+    <a href="#apps">Apps</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-pressed="false">Light</button>
+    </div>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 aria-label="We build AI-powered apps and websites.">We build <em>AI-powered</em> apps and websites.</h1>
+    <p>Bring the idea. Techaimz adds the AI, the design and the motion, then ships it.</p>
+    <div class="actions">
+      <a class="btn" href="#services">See services</a>
+      <a class="btn ghost" href="#apps">See our apps</a>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="assets/apps/pdf-1.webp" alt="" data-depth="0.6">
+      <img src="assets/apps/tasbeeh-1.webp" alt="" data-depth="0.8">
+      <img src="assets/apps/capzo-1.webp" alt="" data-depth="1">
+      <img src="assets/apps/gym-1.webp" alt="" data-depth="0.8">
+      <img src="assets/apps/pdf-2.webp" alt="" data-depth="0.6">
+    </div>
+  </section>
+
+  <div class="ribbons" aria-hidden="true">
+  <div class="ticker">
+    <div class="track">
+      <img src="assets/apps/capzo-icon.webp" alt=""><span>Capzo</span>
+      <img src="assets/apps/pdf-icon.webp" alt=""><span>PDF Ready</span>
+      <img src="assets/apps/gym-icon.webp" alt=""><span>Gym Hisaab</span>
+      <img src="assets/apps/tasbeeh-icon.webp" alt=""><span>Tasbeeh Counter</span>
+      <img src="assets/apps/school-icon.webp" alt=""><span>Cursed School</span>
+    </div>
+  </div>
+
+  <div class="ticker alt" aria-hidden="true"><div class="track"><span>Websites</span><i></i><span>Mobile apps</span><i></i><span>AI integration</span><i></i><span>Desktop apps</span><i></i><span>Video editing</span><i></i><span>Thumbnails</span><i></i><span>Channel art</span><i></i></div></div>
+  </div>
+
+  <section class="services flip" id="services">
+    <h2>What we can do for you</h2>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Websites</h3>
+        <p>Fast, animated sites that make a small business look established.</p>
+      </div>
+      <ul><li>Landing pages</li><li>Portfolios</li><li>Business sites</li><li>Motion and parallax</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=Website%20project">Start a project</a>
+    </article>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="3"/><path d="M11 18.5h2"/></svg></span>
+        <h3>Mobile apps and games</h3>
+        <p>Android apps and games, from the first screen to the Play Store.</p>
+      </div>
+      <ul><li>Android apps</li><li>Casual games</li><li>Interface design</li><li>Play Store publishing</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=Mobile%20app%20project">Start a project</a>
+    </article>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM18.5 16l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span>
+        <h3>AI integration</h3>
+        <p>AI inside your product, where it saves real work.</p>
+      </div>
+      <ul><li>Auto captions</li><li>Speech to text</li><li>Chat assistants</li><li>Workflow automation</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=AI%20project">Start a project</a>
+    </article>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg></span>
+        <h3>Desktop apps</h3>
+        <p>Tools for your computer that do the repetitive part for you.</p>
+      </div>
+      <ul><li>Windows tools</li><li>Business software</li><li>Helper utilities</li><li>Printing and files</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=Desktop%20app%20project">Start a project</a>
+    </article>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span>
+        <h3>Video editing</h3>
+        <p>Edits that keep people watching to the end.</p>
+      </div>
+      <ul><li>YouTube videos</li><li>Reels and Shorts</li><li>Captions</li><li>Motion graphics</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=Video%20editing%20project">Start a project</a>
+    </article>
+    <article class="service">
+      <div>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5l5 5L9 20H4v-5zM12.5 6.5l5 5"/></svg></span>
+        <h3>Graphic design</h3>
+        <p>Artwork that earns the click before anyone reads a word.</p>
+      </div>
+      <ul><li>Thumbnails</li><li>Banners</li><li>YouTube channel art</li><li>Logos and posters</li></ul>
+      <a class="btn" href="mailto:techaimzofficial@gmail.com?subject=Design%20project">Start a project</a>
+    </article>
+  </section>
+
+  <div id="apps">
+    <header class="apps-head"><h2>Apps we have shipped</h2><p>Our own products, live on Google Play.</p></header>
+    <article class="app" style="--tone:#c6ff3d">
+      <div class="info">
+        <img class="icon" src="assets/apps/capzo-icon.webp" alt="" width="88" height="88">
+        <h2>Capzo</h2>
+        <p class="lead">Tap once and your video gets captions, timed to every word.</p>
+        <ul><li>English, Urdu, Hindi and Roman Urdu</li><li>More than 50 animated caption styles</li><li>Timeline editor, teleprompter, up to 4K export</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.capzo.app" target="_blank" rel="noopener">Get Capzo</a>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="assets/apps/capzo-1.webp" alt="Capzo teleprompter screen">
+        <img loading="lazy" src="assets/apps/capzo-2.webp" alt="Capzo screenshot">
+        <img loading="lazy" src="assets/apps/capzo-3.webp" alt="Capzo screenshot">
+      </div>
+    </article>
+
+    <article class="app" style="--tone:#4d9bff">
+      <div class="info">
+        <img class="icon" src="assets/apps/pdf-icon.webp" alt="" width="88" height="88">
+        <h2>PDF Ready to Print</h2>
+        <p class="lead">Your phone becomes a print shop: scan, fix, print.</p>
+        <ul><li>Wi-Fi printers, or an old USB printer through your PC</li><li>Camera scanner with crop and clean-up</li><li>ID cards, forms, invoices and photos</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pdfready.myapp" target="_blank" rel="noopener">Get PDF Ready</a>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="assets/apps/pdf-1.webp" alt="PDF Ready screenshot">
+        <img loading="lazy" src="assets/apps/pdf-2.webp" alt="PDF Ready screenshot">
+        <img loading="lazy" src="assets/apps/pdf-3.webp" alt="PDF Ready screenshot">
+      </div>
+    </article>
+
+    <article class="app" style="--tone:#ff9a0a">
+      <div class="info">
+        <img class="icon" src="assets/apps/gym-icon.webp" alt="" width="88" height="88">
+        <h2>Gym Hisaab</h2>
+        <p class="lead">Members, fees and dues for your gym, in one place.</p>
+        <ul><li>See who has paid and who is overdue</li><li>Monthly revenue with Excel export</li><li>Packages, trainers and diet plans</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gymhisaab.gym_hisaab" target="_blank" rel="noopener">Get Gym Hisaab</a>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="assets/apps/gym-1.webp" alt="Gym Hisaab screenshot">
+        <img loading="lazy" src="assets/apps/gym-2.webp" alt="Gym Hisaab screenshot">
+        <img loading="lazy" src="assets/apps/gym-3.webp" alt="Gym Hisaab screenshot">
+      </div>
+    </article>
+
+    <article class="app" style="--tone:#2fd6a3">
+      <div class="info">
+        <img class="icon" src="assets/apps/tasbeeh-icon.webp" alt="" width="88" height="88">
+        <h2>Tasbeeh Counter</h2>
+        <p class="lead">A quiet digital tasbeeh for zikr and azkar.</p>
+        <ul><li>One tap to count</li><li>Qibla compass built in</li><li>Light and dark mode, works offline</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.tasbeehcounter.app" target="_blank" rel="noopener">Get Tasbeeh Counter</a>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="assets/apps/tasbeeh-1.webp" alt="Tasbeeh Counter screenshot">
+        <img loading="lazy" src="assets/apps/tasbeeh-2.webp" alt="Tasbeeh Counter screenshot">
+        <img loading="lazy" src="assets/apps/tasbeeh-3.webp" alt="Tasbeeh Counter screenshot">
+      </div>
+    </article>
+
+    <article class="app solo" style="--tone:#ff5a36">
+      <div class="info">
+        <img class="icon" src="assets/apps/school-icon.webp" alt="" width="88" height="88">
+        <h2>Cursed School</h2>
+        <p class="lead">The bell rang. The school is cursed. Every safe thing is a trap.</p>
+        <ul><li>10 levels, ending in the principal's office</li><li>Instant restart and a death counter</li><li>Spooky and funny, never gory</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.cursedschool.game" target="_blank" rel="noopener">Play Cursed School</a>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="assets/apps/school-3.webp" alt="Cursed School gameplay">
+      </div>
+    </article>
+  </div>
+
+  <!-- hidden until real client reviews are in: remove "hidden" to show it -->
+  <section class="reviews flip" id="reviews" hidden>
+    <h2>What clients say</h2>
+    <div class="grid">
+      <figure class="review">
+        <span>Sample</span>
+        <blockquote>A real client’s words about their website will go here.</blockquote>
+        <figcaption>Client name, website project</figcaption>
+      </figure>
+      <figure class="review">
+        <span>Sample</span>
+        <blockquote>A real client’s words about their app will go here.</blockquote>
+        <figcaption>Client name, app project</figcaption>
+      </figure>
+      <figure class="review">
+        <span>Sample</span>
+        <blockquote>A real client’s words about their video or design work will go here.</blockquote>
+        <figcaption>Client name, video and design</figcaption>
+      </figure>
+    </div>
+    <p>Worked with us? <a href="mailto:techaimzofficial@gmail.com?subject=My%20review">Send your review</a>.</p>
+  </section>
+
+  <section class="studio flip" id="studio">
+    <div class="studio-text">
+      <h2 class="words">One studio for the code, the video and the artwork, so your brand looks like one brand.</h2>
+      <p>Tell us what you need. One message is enough to start the conversation.</p>
+      <button type="button" class="btn" data-contact>Start a project</button>
+    </div>
+    <div class="studio-art" aria-hidden="true"></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Have a project in mind? Write to us.</h2>
+    <a class="mail" href="mailto:techaimzofficial@gmail.com" data-text="techaimzofficial@gmail.com"><span class="mail-text">techaimzofficial@gmail.com</span></a>
+    <p class="tagline">AI-powered apps and websites, plus video editing and design.</p>
+    <button type="button" class="btn" data-contact>Open contact form</button>
+  </section>
+</main>
+
+<button id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<footer>
+  <div class="foot">
+    <div class="foot-id">
+    <a class="foot-brand" href="#top" aria-label="Techaimz, back to top">
+      <img src="assets/techaimz-ta.png" alt="" width="56" height="56">
+      <strong>Techaimz</strong>
+    </a>
+      <p class="legal">© 2026 Techaimz</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#apps">Apps</a>
+      <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="foot-buttons">
+      <a class="btn" href="https://play.google.com/store/apps/developer?id=Techaimz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5Z"/></svg>Google Play</a>
+      <a class="btn ghost" href="mailto:techaimzofficial@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie_light.min.js"></script>
+<script src="main.js"></script>
+<script src="fx.js"></script>
+<script src="techtext.js"></script>
+<script src="rbits.js"></script>
+<script src="starborder.js"></script>
+<script src="warptext.js"></script>
+<script src="tiltcards.js"></script>
+<script src="lotties-data.js"></script>
+<script src="lotties.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
